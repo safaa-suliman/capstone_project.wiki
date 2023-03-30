@@ -16,7 +16,7 @@ Finally, we used our model to create a web application that could take an image 
 
 Overall, this project provided an excellent opportunity to explore deep learning and create a practical application of image classification. We learned how to preprocess data, build and optimize a CNN model, and implement transfer learning. This project has many potential extensions, including fine-tuning the model for specific dog breeds or expanding it to recognize other types of animals.
 
-**for more details you can referee to the full project report available here **
+### for more details you can referee to the full project report available here https://github.com/safaa-suliman/capstone_project/wiki/Write-an-Algorithm-for-a-Dog-Identification-App
 
 
 
