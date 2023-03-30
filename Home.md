@@ -12,7 +12,7 @@ With the data ready, we proceeded to build our CNN model. We started with a basi
 
 To improve our model further, we implemented transfer learning using the pre-trained VGG16 model. By freezing the pre-trained layers and training only the last few layers, we achieved an accuracy of 93.8%, a significant improvement over our previous model.
 
-Finally, we used our model to create a web application that could take an image of a dog or human face and identify the dog breed or human resemblance.
+
 
 Overall, this project provided an excellent opportunity to explore deep learning and create a practical application of image classification. We learned how to preprocess data, build and optimize a CNN model, and implement transfer learning. This project has many potential extensions, including fine-tuning the model for specific dog breeds or expanding it to recognize other types of animals.
 
