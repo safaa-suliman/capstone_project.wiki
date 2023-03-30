@@ -1,5 +1,5 @@
-# **Write an Algorithm for a Dog Identification App
-# **
+# Write an Algorithm for a Dog Identification App
+#
 
 ## **Introduction:**
 The dog project is a computer vision project that aims to classify dog breeds from images. The project's origin is the Udacity Data Scientist Nanodegree program, the project aims to building a pipeline that can take an image of a dog as input and classify the breed of the dog as one of 133 possible breeds.
@@ -10,13 +10,13 @@ The problem is to create a machine learning model that can accurately classify i
 To solve this problem, we will use a convolutional neural network (CNN) to learn the features that are important for classifying dog breeds. The CNN will be trained on a large dataset of labeled dog images, which will enable it to learn the patterns and structures that distinguish different breeds. The model will be trained using transfer learning approach which will involve pre-trained models such as ResNet50 or InceptionV3.
 We will start by importing and preprocessing the data. Next, we will build a CNN architecture, which will consist of multiple convolutional and pooling layers, followed by fully connected layers. We will use dropout and batch normalization to prevent overfitting of the model.
 Once the model is trained, we will evaluate its performance on a validation dataset, and tune its hyperparameters as necessary to improve its accuracy. Finally, we will use the trained model to predict the breed of dogs in new images.                                      
-**## # Metrics**                                                       
+ ## Metrics                                                       
 **The two common metrics used to measure the performance of a model are:**
 -	Accuracy: Accuracy measures the proportion of correctly classified instances in the test set. In the code, the accuracy is calculated by comparing the predicted labels to the true labels for each image in the test set. 
 The resulting percentage of correct predictions is stored in the test_accuracy variable. We used it because it is which is common metric for image classification tasks and useful for evaluating the model's ability to generalize to new, unseen data.
 -	Confusion matrix: A confusion matrix is a table that summarizes the performance of a classification model on a set of test data for which the true values are known. It compares the true labels of the test data to the predicted labels, and shows how often the model correctly or incorrectly classified the data. The confusion matrix can be useful for identifying the strengths and weaknesses of the model, and for making decisions about how to improve it.
 -	The accuracy score and F1-score are used to evaluate the performance of the model on the test set.
-**## Analysis:**
+##  Analysis:
 The Project uses two main datasets:
 1.	The Human dataset: A collection of 13,233 labeled images of human faces. Each image is 250x250 pixels in size and contains a single face. The labels in this dataset indicate the presence of a human face.
 2.	The Dog dataset: A collection of 8,351 labeled images of dogs. Each image is also 250x250 pixels in size and contains a single dog. The labels in this dataset indicate the breed of the dog.
@@ -40,7 +40,7 @@ The model was trained using categorical cross-entropy loss function and Adam opt
 One of the main complications that occurred during the coding process was the need to preprocess the image data to make it suitable for input into the CNN. This involved resizing the images, converting them to arrays, and normalizing the pixel values. We also had to be careful to properly split the data into training, validation, and test sets to prevent overfitting.
 To improve the model's performance, several techniques and algorithms implemented. Firstly, data augmentation was used to increase the size of the training dataset, and dropout added to prevent overfitting. The number of filters in the convolutional layers also increased to capture more features.
 In addition, transfer learning used to leverage pre-trained models such as VGG-16 and ResNet50.  During the coding process, some complications were encountered. One of the main issues was dealing with the large size of the pre-trained models, which required significant computational resources and memory.                                                                                         
-**## Results:**                                                      
+##  Results:                                                      
 The initial model used transfer learning with VGG-16 architecture, which gave a test accuracy of around 80%. However, further improvements were made by experimenting with different hyperparameters and optimizer functions.
 One significant improvement was seen by using data augmentation techniques, which helped to increase the size of the training dataset and reduce overfitting. This resulted in a significant improvement in accuracy, with the final model achieving a test accuracy of around 88%.
 Another improvement was seen by using the Xception architecture, which is a deeper and more complex network than VGG-16. This architecture helped to capture more intricate features in the images and resulted in a further improvement in accuracy.
