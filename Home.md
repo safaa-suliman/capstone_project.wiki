@@ -18,16 +18,16 @@ Overall, this project provided an excellent opportunity to explore deep learning
 
 
 Resources:
-The data I used is the data offered by 
-           	Udacity Data Scientist Nanodegree Program - https://www.udacity.com/course/data-scientist-nanodegree--nd025.
-	       The workspace is also the Udacity Data Scientist Nanodegree Program workspace.            
-          Some references for libraries and models used:
-	     OpenCV Library - https://opencv.org/
-	    TensorFlow Library - https://www.tensorflow.org/
-	Keras Library - https://keras.io/
-	ResNet50 model - https://arxiv.org/abs/1512.03385
-	Xception model - https://arxiv.org/abs/1610.02357
-	VGG16 model - https://arxiv.org/abs/1409.1556
+The data I used is the data offered by                                   
+           	Udacity Data Scientist Nanodegree Program - https://www.udacity.com/course/data-scientist-nanodegree--nd025.                                 
+	       The workspace is also the Udacity Data Scientist Nanodegree Program workspace.                                                             
+          Some references for libraries and models used:                                                   
+	     OpenCV Library - https://opencv.org/                                                                    
+	    TensorFlow Library - https://www.tensorflow.org/                                                                                                                                            
+	Keras Library - https://keras.io/                                                                             
+	ResNet50 model - https://arxiv.org/abs/1512.03385                                                                      
+	Xception model - https://arxiv.org/abs/1610.02357                                                               
+	VGG16 model - https://arxiv.org/abs/1409.1556                                                      
 
 
 ### for more details you can referee to the full project report available here https://github.com/safaa-suliman/capstone_project/wiki/Write-an-Algorithm-for-a-Dog-Identification-App
